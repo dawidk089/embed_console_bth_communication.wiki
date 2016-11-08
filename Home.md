@@ -6,4 +6,4 @@ Lenovo G780
 all update (recursive!)
 pip install sip (sip-4.18.1)
 python -m pip install --upgrade pip (9.0.1)
-pip3 install PyQt5
+pip3 install PyQt5 (PyQt5-5.7)
